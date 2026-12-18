@@ -9133,3 +9133,21 @@ ul.slick-dots > li.slick-active > button {
 li.categoria-id-6135195.borda-principal {
     display: none !important;
 }
+
+.pagina-pagina .caixa-sombreada {
+    background: #fff;
+    border-radius: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .pagina-pagina .caixa-sombreada {
+        background: #fff;
+        border-radius: 20px;
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .breadcrumbs ul {
+        text-align: center;
+    }
+}
